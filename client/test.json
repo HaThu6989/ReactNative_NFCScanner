@@ -1,0 +1,63 @@
+{
+  "NfcManager": {
+    "_clientListeners": {},
+    "_hasTagEventRegistrationAndroid": "[Function anonymous]",
+    "_onDiscoverBackgroundTag": "[Function anonymous]",
+    "_onDiscoverTag": "[Function anonymous]",
+    "_onSessionClosedIOS": "[Function anonymous]",
+    "_onStateChangedAndroid": "[Function anonymous]",
+    "_subscribeNativeEvents": "[Function anonymous]",
+    "_subscriptions": {
+      "NfcManagerDiscoverBackgroundTag": {"remove": "[Function remove]"},
+      "NfcManagerDiscoverTag": {"remove": "[Function remove]"},
+      "NfcManagerStateChanged": {"remove": "[Function remove]"}
+    },
+    "cancelTechnologyRequest": "[Function anonymous]",
+    "cleanUpTagRegistration": false,
+    "clearBackgroundTag": "[Function anonymous]",
+    "close": "[Function anonymous]",
+    "connect": "[Function anonymous]",
+    "getBackgroundTag": "[Function anonymous]",
+    "getLaunchTagEvent": "[Function anonymous]",
+    "getMaxTransceiveLength": "[Function anonymous]",
+    "goToNfcSetting": "[Function anonymous]",
+    "isEnabled": "[Function anonymous]",
+    "requestTechnology": "[Function anonymous]",
+    "setAlertMessage": "[Function DoNothing]",
+    "setNdefPushMessage": "[Function anonymous]",
+    "setTimeout": "[Function anonymous]",
+    "transceive": "[Function anonymous]"
+  },
+  "NfcManager2": {
+    "_clientListeners": {
+      "NfcManagerDiscoverTag": "[Function anonymous]",
+      "NfcManagerSessionClosed": "[Function anonymous]"
+    },
+    "_hasTagEventRegistrationAndroid": "[Function anonymous]",
+    "_onDiscoverBackgroundTag": "[Function anonymous]",
+    "_onDiscoverTag": "[Function anonymous]",
+    "_onSessionClosedIOS": "[Function anonymous]",
+    "_onStateChangedAndroid": "[Function anonymous]",
+    "_subscribeNativeEvents": "[Function anonymous]",
+    "_subscriptions": {
+      "NfcManagerDiscoverBackgroundTag": {"remove": "[Function remove]"},
+      "NfcManagerDiscoverTag": {"remove": "[Function remove]"},
+      "NfcManagerStateChanged": {"remove": "[Function remove]"}
+    },
+    "cancelTechnologyRequest": "[Function anonymous]",
+    "cleanUpTagRegistration": false,
+    "clearBackgroundTag": "[Function anonymous]",
+    "close": "[Function anonymous]",
+    "connect": "[Function anonymous]",
+    "getBackgroundTag": "[Function anonymous]",
+    "getLaunchTagEvent": "[Function anonymous]",
+    "getMaxTransceiveLength": "[Function anonymous]",
+    "goToNfcSetting": "[Function anonymous]",
+    "isEnabled": "[Function anonymous]",
+    "requestTechnology": "[Function anonymous]",
+    "setAlertMessage": "[Function DoNothing]",
+    "setNdefPushMessage": "[Function anonymous]",
+    "setTimeout": "[Function anonymous]",
+    "transceive": "[Function anonymous]"
+  }
+}
